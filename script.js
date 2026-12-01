@@ -7,7 +7,18 @@ const translations = {
     aboutTitle:"Toza kod. Kuchli taqdimot. Unutilmas tajriba.",
     aboutText:"Men responsiv, tezkor va interaktiv web-saytlar yarataman. Har bir detallga ishonchli, har bir harakat maqsadga ega bo‘lishi uchun e’tibor beraman.",
     aboutLink:"Men bilan ishlang", statYears:"Yillik tajriba", statProjects:"Yakunlangan loyiha", statPassion:"Ijodiy yondashuv",
-    projectsTitle:"Tanlangan ishlar", projectsCopy:"Bu joyga o‘zingizning loyihalaringizni qo‘shing.",
+    projectsTitle:"Tanlangan ishlar", projectsCopy:"Loyihalar, ob-havo va kunlik reja — bir joyda.", seeProject:"Loyihani ko‘rish ↗",
+    weatherToday:"Bugungi ob-havo", weatherCity:"Toshkent, O‘zbekiston", weatherLoading:"Yuklanmoqda...",
+    weatherUpdating:"Yangilanmoqda...", weatherError:"Ob-havo ma’lumotini olib bo‘lmadi", weatherWindUnit:"km/soat",
+    weatherFeelsLike:"His qilinishi", weatherWind:"Shamol", weatherSource:"Open-Meteo manbasi", weatherRefreshLabel:"Ob-havoni yangilash",
+    weatherRefresh:"Yangilash ↻", weatherCardTitle:"Toshkent ob-havosi", weatherLive:"Jonli ma’lumot",
+    weatherClear:"Ochiq", weatherMainlyClear:"Asosan ochiq", weatherPartlyCloudy:"Qisman bulutli",
+    weatherOvercast:"Bulutli", weatherFog:"Tuman", weatherDrizzle:"Mayda yomg‘ir",
+    weatherRain:"Yomg‘ir", weatherSnow:"Qor", weatherShowers:"Jala", weatherSnowShowers:"Qor jala",
+    weatherThunderstorm:"Momaqaldiroq", weatherUnknown:"Ob-havo",
+    calendarEyebrow:"Vaqtingizni rejalashtiring", calendarTitle:"Kalendar", calendarToday:"Bugun",
+    previousMonth:"Oldingi oy", nextMonth:"Keyingi oy", calendarGridLabel:"Kalendar kunlari",
+    statYears:"Yillik tajriba", statProjects:"Yakunlangan loyiha", statPassion:"Ijodiy yondashuv",
     contactEyebrow:"Loyihangiz bormi?", contactTitle:"Keling, biror narsa ajoyib yarataylik.",
     contactFormTitle:"Xabar yuborish", nameLabel:"Ismingiz", namePlaceholder:"Ismingizni kiriting",
     phoneLabel:"Telefon raqamingiz", phonePlaceholder:"+998 90 123 45 67",
@@ -30,7 +41,17 @@ const translations = {
     aboutTitle:"Clean code. Strong presentation. Memorable experience.",
     aboutText:"I create responsive, fast and interactive websites. I pay attention so every detail and every movement has a purpose.",
     aboutLink:"Work with me", statYears:"Years of experience", statProjects:"Completed projects", statPassion:"Creative approach",
-    projectsTitle:"Selected work", projectsCopy:"You can add your own projects here.",
+    projectsTitle:"Selected work", projectsCopy:"Projects, weather and your daily plans — all in one place.", seeProject:"View project ↗",
+    weatherToday:"Today's weather", weatherCity:"Tashkent, Uzbekistan", weatherLoading:"Loading...",
+    weatherUpdating:"Updating...", weatherError:"Weather data is unavailable", weatherWindUnit:"km/h",
+    weatherFeelsLike:"Feels like", weatherWind:"Wind", weatherSource:"Data by Open-Meteo", weatherRefreshLabel:"Refresh weather",
+    weatherRefresh:"Refresh ↻", weatherCardTitle:"Tashkent weather", weatherLive:"Live data",
+    weatherClear:"Clear", weatherMainlyClear:"Mostly clear", weatherPartlyCloudy:"Partly cloudy",
+    weatherOvercast:"Overcast", weatherFog:"Fog", weatherDrizzle:"Drizzle", weatherRain:"Rain",
+    weatherSnow:"Snow", weatherShowers:"Showers", weatherSnowShowers:"Snow showers",
+    weatherThunderstorm:"Thunderstorm", weatherUnknown:"Weather",
+    calendarEyebrow:"Make time for what matters", calendarTitle:"Calendar", calendarToday:"Today",
+    previousMonth:"Previous month", nextMonth:"Next month", calendarGridLabel:"Calendar days",
     contactEyebrow:"Have a project?", contactTitle:"Let's create something amazing.",
     contactFormTitle:"Send a message", nameLabel:"Your name", namePlaceholder:"Enter your name",
     phoneLabel:"Your phone number", phonePlaceholder:"+1 555 123 4567",
@@ -53,7 +74,17 @@ const translations = {
     aboutTitle:"Чистый код. Сильная подача. Незабываемый опыт.",
     aboutText:"Я создаю адаптивные, быстрые и интерактивные сайты. Каждая деталь и каждое движение имеют свой смысл.",
     aboutLink:"Начать проект", statYears:"Лет опыта", statProjects:"Завершенных проектов", statPassion:"Творческий подход",
-    projectsTitle:"Избранные работы", projectsCopy:"Здесь вы можете добавить свои проекты.",
+    projectsTitle:"Избранные работы", projectsCopy:"Проекты, погода и планы на день — в одном месте.", seeProject:"Смотреть проект ↗",
+    weatherToday:"Погода сегодня", weatherCity:"Ташкент, Узбекистан", weatherLoading:"Загрузка...",
+    weatherUpdating:"Обновление...", weatherError:"Не удалось загрузить погоду", weatherWindUnit:"км/ч",
+    weatherFeelsLike:"Ощущается как", weatherWind:"Ветер", weatherSource:"Данные Open-Meteo", weatherRefreshLabel:"Обновить погоду",
+    weatherRefresh:"Обновить ↻", weatherCardTitle:"Погода в Ташкенте", weatherLive:"Актуальные данные",
+    weatherClear:"Ясно", weatherMainlyClear:"Преимущественно ясно", weatherPartlyCloudy:"Переменная облачность",
+    weatherOvercast:"Облачно", weatherFog:"Туман", weatherDrizzle:"Морось", weatherRain:"Дождь",
+    weatherSnow:"Снег", weatherShowers:"Ливень", weatherSnowShowers:"Снегопад",
+    weatherThunderstorm:"Гроза", weatherUnknown:"Погода",
+    calendarEyebrow:"Планируйте своё время", calendarTitle:"Календарь", calendarToday:"Сегодня",
+    previousMonth:"Предыдущий месяц", nextMonth:"Следующий месяц", calendarGridLabel:"Дни календаря",
     contactEyebrow:"Есть проект?", contactTitle:"Давайте создадим что-то потрясающее.",
     contactFormTitle:"Отправить сообщение", nameLabel:"Ваше имя", namePlaceholder:"Введите имя",
     phoneLabel:"Ваш номер телефона", phonePlaceholder:"+7 900 123-45-67",
@@ -81,9 +112,22 @@ function setLanguage(lang) {
     const key = el.dataset.i18nPlaceholder;
     if (translations[lang][key]) el.placeholder = translations[lang][key];
   });
+  document.querySelectorAll("[data-i18n-aria-label]").forEach(el => {
+    const key = el.dataset.i18nAriaLabel;
+    if (translations[lang][key]) el.setAttribute("aria-label", translations[lang][key]);
+  });
+  document.querySelectorAll("[data-weather-key]").forEach(el => {
+    const key = el.dataset.weatherKey;
+    if (translations[lang][key]) el.textContent = translations[lang][key];
+  });
+  const weatherWind = document.querySelector("#weather-wind");
+  if (weatherWind.dataset.speed) weatherWind.textContent = `${weatherWind.dataset.speed} ${translations[lang].weatherWindUnit}`;
   localStorage.setItem("isroil-language", lang);
 }
-languageSelect.addEventListener("change", event => setLanguage(event.target.value));
+languageSelect.addEventListener("change", event => {
+  setLanguage(event.target.value);
+  renderCalendar();
+});
 const savedLanguage = localStorage.getItem("isroil-language");
 if (savedLanguage && translations[savedLanguage]) {
   languageSelect.value = savedLanguage;
@@ -184,6 +228,144 @@ document.querySelectorAll(".stats strong").forEach((counter, index) => {
 
 document.querySelector("#year").textContent = new Date().getFullYear();
 updateHero();
+
+const calendarDate = new Date();
+calendarDate.setDate(1);
+const calendarGrid = document.querySelector("#calendar-grid");
+const calendarMonth = document.querySelector("#calendar-month");
+const dateLocale = { uz:"uz-UZ", en:"en-US", ru:"ru-RU" };
+
+function renderCalendar() {
+  const lang = document.documentElement.lang;
+  const locale = dateLocale[lang] || dateLocale.uz;
+  const year = calendarDate.getFullYear();
+  const month = calendarDate.getMonth();
+  const today = new Date();
+  const weekdayFormat = new Intl.DateTimeFormat(locale, { weekday:"short", timeZone:"UTC" });
+  const dateFormat = new Intl.DateTimeFormat(locale, { weekday:"long", day:"numeric", month:"long", year:"numeric" });
+
+  calendarMonth.textContent = new Intl.DateTimeFormat(locale, { month:"long", year:"numeric" }).format(calendarDate);
+  calendarGrid.replaceChildren();
+
+  for (let day = 0; day < 7; day += 1) {
+    const weekday = document.createElement("span");
+    weekday.className = "calendar-weekday";
+    weekday.textContent = weekdayFormat.format(new Date(Date.UTC(2024, 0, day + 1)));
+    calendarGrid.append(weekday);
+  }
+
+  const firstWeekday = (new Date(year, month, 1).getDay() + 6) % 7;
+  const daysInMonth = new Date(year, month + 1, 0).getDate();
+  for (let blank = 0; blank < firstWeekday; blank += 1) {
+    const emptyDay = document.createElement("span");
+    emptyDay.className = "calendar-day calendar-empty";
+    emptyDay.setAttribute("aria-hidden", "true");
+    calendarGrid.append(emptyDay);
+  }
+
+  for (let day = 1; day <= daysInMonth; day += 1) {
+    const date = new Date(year, month, day);
+    const dayCell = document.createElement("span");
+    dayCell.className = "calendar-day";
+    dayCell.textContent = String(day);
+    dayCell.setAttribute("aria-label", dateFormat.format(date));
+    if (day === today.getDate() && month === today.getMonth() && year === today.getFullYear()) {
+      dayCell.classList.add("is-today");
+      dayCell.setAttribute("aria-current", "date");
+    }
+    calendarGrid.append(dayCell);
+  }
+}
+
+document.querySelector("#calendar-prev").addEventListener("click", () => {
+  calendarDate.setMonth(calendarDate.getMonth() - 1);
+  renderCalendar();
+});
+document.querySelector("#calendar-next").addEventListener("click", () => {
+  calendarDate.setMonth(calendarDate.getMonth() + 1);
+  renderCalendar();
+});
+renderCalendar();
+
+const weatherTranslations = {
+  0:["weatherClear","☀"],
+  1:["weatherMainlyClear","🌤"],
+  2:["weatherPartlyCloudy","⛅"],
+  3:["weatherOvercast","☁"],
+  45:["weatherFog","🌫"],
+  48:["weatherFog","🌫"],
+  51:["weatherDrizzle","🌦"],
+  53:["weatherDrizzle","🌦"],
+  55:["weatherDrizzle","🌦"],
+  56:["weatherDrizzle","🌧"],
+  57:["weatherDrizzle","🌧"],
+  61:["weatherRain","🌧"],
+  63:["weatherRain","🌧"],
+  65:["weatherRain","🌧"],
+  66:["weatherRain","🌧"],
+  67:["weatherRain","🌧"],
+  71:["weatherSnow","🌨"],
+  73:["weatherSnow","🌨"],
+  75:["weatherSnow","❄"],
+  77:["weatherSnow","❄"],
+  80:["weatherShowers","🌦"],
+  81:["weatherShowers","🌧"],
+  82:["weatherShowers","🌧"],
+  85:["weatherSnowShowers","🌨"],
+  86:["weatherSnowShowers","🌨"],
+  95:["weatherThunderstorm","⛈"],
+  96:["weatherThunderstorm","⛈"],
+  99:["weatherThunderstorm","⛈"]
+};
+const weatherWidget = document.querySelector("#weather-widget");
+const weatherCondition = document.querySelector("#weather-condition");
+const weatherRefresh = document.querySelector("#weather-refresh");
+
+async function loadWeather() {
+  const lang = document.documentElement.lang;
+  weatherWidget.setAttribute("aria-busy", "true");
+  weatherRefresh.disabled = true;
+  weatherCondition.dataset.weatherKey = "weatherUpdating";
+  weatherCondition.textContent = translations[lang].weatherUpdating;
+
+  try {
+    const params = new URLSearchParams({
+      latitude:"41.2995",
+      longitude:"69.2401",
+      current:"temperature_2m,apparent_temperature,weather_code,wind_speed_10m,is_day",
+      timezone:"Asia/Tashkent"
+    });
+    const response = await fetch(`https://api.open-meteo.com/v1/forecast?${params}`);
+    if (!response.ok) throw new Error(`Weather service returned ${response.status}`);
+    const data = await response.json();
+    const current = data.current;
+    if (!current || ![current.temperature_2m,current.apparent_temperature,current.weather_code,current.wind_speed_10m].every(Number.isFinite)) {
+      throw new Error("Weather service returned incomplete current conditions");
+    }
+
+    const currentLanguage = document.documentElement.lang;
+    const [conditionKey, icon] = weatherTranslations[current.weather_code] || ["weatherUnknown","☁"];
+    weatherCondition.dataset.weatherKey = conditionKey;
+    weatherCondition.textContent = translations[currentLanguage][conditionKey];
+    document.querySelector("#weather-icon").textContent = current.weather_code === 0 && current.is_day === 0 ? "☾" : icon;
+    document.querySelector("#weather-temperature").textContent = `${Math.round(current.temperature_2m)}°C`;
+    document.querySelector("#weather-feels-like").textContent = `${Math.round(current.apparent_temperature)}°C`;
+    const windSpeed = document.querySelector("#weather-wind");
+    windSpeed.dataset.speed = String(Math.round(current.wind_speed_10m));
+    windSpeed.textContent = `${windSpeed.dataset.speed} ${translations[currentLanguage].weatherWindUnit}`;
+  } catch (error) {
+    console.error("Could not load weather:", error);
+    const currentLanguage = document.documentElement.lang;
+    weatherCondition.dataset.weatherKey = "weatherError";
+    weatherCondition.textContent = translations[currentLanguage].weatherError;
+  } finally {
+    weatherWidget.setAttribute("aria-busy", "false");
+    weatherRefresh.disabled = false;
+  }
+}
+
+weatherRefresh.addEventListener("click", loadWeather);
+loadWeather();
 
 const contactForm = document.querySelector("#contact-form");
 const contactFormStatus = document.querySelector("#contact-form-status");

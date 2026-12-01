@@ -103,7 +103,7 @@
         <div class="section-label"><span>02</span><p data-i18n="navProjects">Loyihalar</p></div>
         <div class="projects-heading">
           <h2 data-i18n="projectsTitle">Tanlangan ishlar</h2>
-          <p data-i18n="projectsCopy">Bu joyga o‘zingizning loyihalaringizni qo‘shing.</p>
+          <p data-i18n="projectsCopy">Loyihalar, ob-havo va kunlik reja — bir joyda.</p>
         </div>
 
         <div class="project-list">
@@ -115,7 +115,7 @@
             </div>
             <div class="project-meta">
               <h3>Pizza House — 2026</h3>
-              <span class="see-project">See project ↗</span>
+              <span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span>
             </div>
           </a>
           <a class="project-card" href="https://finsweet-nu-six.vercel.app/" target="_blank" rel="noopener">
@@ -124,7 +124,7 @@
               <img src="images/finsweet-project.png" alt="Finsweet sayt loyihasi" />
               <b>{FINSWEET}</b>
             </div>
-            <div class="project-meta"><h3>Finsweet / 2026</h3><span class="see-project">See project ↗</span></div>
+            <div class="project-meta"><h3>Finsweet / 2026</h3><span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span></div>
           </a>
           <a class="project-card" href="https://food-pizza-tjjn.vercel.app/" target="_blank" rel="noopener">
             <div class="project-preview preview-food-pizza">
@@ -132,7 +132,7 @@
               <img src="images/food-pizza-project.png" alt="Food Pizza portfolio ko‘rinishi" />
               <b>{PORTFOLIO}</b>
             </div>
-            <div class="project-meta"><h3>Food Pizza / 2026</h3><span class="see-project">See project ↗</span></div>
+            <div class="project-meta"><h3>Food Pizza / 2026</h3><span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span></div>
           </a>
           <a class="project-card" href="https://mahid-three.vercel.app/" target="_blank" rel="noopener">
             <div class="project-preview preview-mahid">
@@ -140,7 +140,7 @@
               <img src="images/mahid-project.png" alt="Mahid smart watch do‘koni preview" />
               <b>MAHID</b>
             </div>
-            <div class="project-meta"><h3>Mahid Watches / 2026</h3><span class="see-project">See project ↗</span></div>
+            <div class="project-meta"><h3>Mahid Watches / 2026</h3><span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span></div>
           </a>
           <a class="project-card" href="https://polar-eight-coral.vercel.app/" target="_blank" rel="noopener">
             <div class="project-preview preview-polar">
@@ -148,7 +148,7 @@
               <img src="images/polar-project.png" alt="Polar muzqaymoq sayti preview" />
               <b>POLAR</b>
             </div>
-            <div class="project-meta"><h3>Polar Ice Cream / 2026</h3><span class="see-project">See project ↗</span></div>
+            <div class="project-meta"><h3>Polar Ice Cream / 2026</h3><span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span></div>
           </a>
           <a class="project-card" href="https://housevop-nine.vercel.app/" target="_blank" rel="noopener">
             <div class="project-preview preview-housevop">
@@ -156,7 +156,7 @@
               <img src="images/housevop-project.png" alt="HouseVOP turar joy majmuasi sayti preview" />
               <b>HOUSEVOP</b>
             </div>
-            <div class="project-meta"><h3>HouseVOP / 2026</h3><span class="see-project">See project ↗</span></div>
+            <div class="project-meta"><h3>HouseVOP / 2026</h3><span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span></div>
           </a>
           <a class="project-card" href="https://freebies-ethp.vercel.app/" target="_blank" rel="noopener">
             <div class="project-preview preview-freebies">
@@ -164,7 +164,7 @@
               <img src="images/freebies-project.png" alt="LaslesVPN website project preview" />
               <b>LASLES VPN</b>
             </div>
-            <div class="project-meta"><h3>LaslesVPN / 2026</h3><span class="see-project">See project ↗</span></div>
+            <div class="project-meta"><h3>LaslesVPN / 2026</h3><span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span></div>
           </a>
           <a class="project-card" href="https://dashboard1-5p29.vercel.app/" target="_blank" rel="noopener">
             <div class="project-preview preview-dashboard">
@@ -172,9 +172,55 @@
               <img src="images/dashboard-project.png" alt="Dashboard admin panel loyiha preview" />
               <b>DASHBOARD</b>
             </div>
-            <div class="project-meta"><h3>Dashboard / 2026</h3><span class="see-project">See project ↗</span></div>
+            <div class="project-meta"><h3>Dashboard / 2026</h3><span class="see-project" data-i18n="seeProject">Loyihani ko‘rish ↗</span></div>
           </a>
+          <article class="project-card weather-project-card">
+            <div class="project-preview weather-preview">
+              <span>09</span>
+              <div class="weather-widget" id="weather-widget" aria-busy="true">
+                <div class="weather-topline">
+                  <div>
+                    <p class="weather-label" data-i18n="weatherToday">Bugungi ob-havo</p>
+                    <h3 data-i18n="weatherCity">Toshkent, O‘zbekiston</h3>
+                  </div>
+                  <span class="weather-icon" id="weather-icon" aria-hidden="true">☀</span>
+                </div>
+                <div class="weather-reading">
+                  <strong id="weather-temperature">--°</strong>
+                  <span id="weather-condition" role="status" aria-live="polite" data-weather-key="weatherLoading">Yuklanmoqda...</span>
+                </div>
+                <div class="weather-details">
+                  <span><b data-i18n="weatherFeelsLike">His qilinishi</b><strong id="weather-feels-like">--°</strong></span>
+                  <span><b data-i18n="weatherWind">Shamol</b><strong id="weather-wind">-- km/soat</strong></span>
+                </div>
+                <div class="weather-actions">
+                  <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer" data-i18n="weatherSource">Open-Meteo manbasi</a>
+                  <button class="weather-refresh" id="weather-refresh" type="button" aria-label="Ob-havoni yangilash" data-i18n="weatherRefresh" data-i18n-aria-label="weatherRefreshLabel">Yangilash ↻</button>
+                </div>
+              </div>
+            </div>
+            <div class="project-meta">
+              <h3 data-i18n="weatherCardTitle">Toshkent ob-havosi</h3>
+              <span class="see-project weather-live"><i></i><span data-i18n="weatherLive">Jonli ma’lumot</span></span>
+            </div>
+          </article>
         </div>
+
+        <section class="calendar-widget" aria-labelledby="calendar-title">
+          <div class="calendar-heading">
+            <div>
+              <p class="calendar-eyebrow" data-i18n="calendarEyebrow">Vaqtingizni rejalashtiring</p>
+              <h3 id="calendar-title" data-i18n="calendarTitle">Kalendar</h3>
+            </div>
+            <div class="calendar-controls">
+              <button type="button" id="calendar-prev" data-i18n-aria-label="previousMonth" aria-label="Oldingi oy">←</button>
+              <p id="calendar-month" aria-live="polite"></p>
+              <button type="button" id="calendar-next" data-i18n-aria-label="nextMonth" aria-label="Keyingi oy">→</button>
+            </div>
+          </div>
+          <div class="calendar-grid" id="calendar-grid" role="group" aria-label="Kalendar kunlari" data-i18n-aria-label="calendarGridLabel"></div>
+          <p class="calendar-note"><span class="today-dot"></span><span data-i18n="calendarToday">Bugun</span></p>
+        </section>
       </section>
 
       <section class="contact section" id="contact">
@@ -187,10 +233,10 @@
           </a>
           <div class="social-links" aria-label="Ijtimoiy tarmoqlar">
             <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-              <img src="./images/facebook.png" alt="Facebook">
+              <img src="./images/facebook.webp" alt="Facebook">
             </a>
             <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
-              <img src="./images/qush.png" alt="X">
+              <img src="./images/twitter.webp" alt="X">
             </a>
             <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
               <img src="./images/instagram.png" alt="Instagram">
